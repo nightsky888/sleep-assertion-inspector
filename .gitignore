@@ -1,0 +1,16 @@
+.DS_Store
+
+# Build outputs
+build/
+*.app/
+*.dSYM/
+
+# SwiftPM / Xcode local state
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Logs
+*.log
