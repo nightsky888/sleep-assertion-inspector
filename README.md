@@ -16,6 +16,14 @@
 - 点击窗口左上角关闭按钮会直接退出 App
 - 支持点击“刷新检查”或按 `Command-R` 重新检查
 
+## 直接下载
+
+可以从 GitHub Releases 下载已经打包好的 App：
+
+[下载最新版](https://github.com/nightsky888/sleep-assertion-inspector/releases/latest)
+
+下载 `SleepAssertionInspector-v1.0.0.zip` 后解压，双击 `熄屏与睡眠阻止检查器.app` 运行。
+
 ## 系统要求
 
 - macOS 13 或更新版本
